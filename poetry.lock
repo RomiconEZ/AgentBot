@@ -1067,14 +1067,14 @@ Flask = "*"
 
 [[package]]
 name = "flask-security-too"
-version = "5.8.4"
+version = "5.8.5"
 description = "Quickly add security features to your Flask application."
 optional = false
 python-versions = ">=3.10"
 groups = ["admin"]
 files = [
-    {file = "flask_security_too-5.8.4-py3-none-any.whl", hash = "sha256:29ebb03717219471ec833baf487583bf07d9d23197d3ce94c208842d2003afd0"},
-    {file = "flask_security_too-5.8.4.tar.gz", hash = "sha256:3bcdcc5cf9275cf456b8647daa2bdea93d5f70f0a5de9df75ea6502d48935723"},
+    {file = "flask_security_too-5.8.5-py3-none-any.whl", hash = "sha256:032da39cea977b602d002ed2e4ddc9fc8c73c51ce2d5745e3a20dfd011972cb1"},
+    {file = "flask_security_too-5.8.5.tar.gz", hash = "sha256:63a5b8b21b4f2d963414e4b2dfb6e749a4c7ffab75750c203e24df898a899b11"},
 ]
 
 [package.dependencies]
