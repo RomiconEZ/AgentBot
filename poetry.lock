@@ -2743,14 +2743,14 @@ files = [
 
 [[package]]
 name = "sentry-sdk"
-version = "3.0.1"
+version = "3.1.0"
 description = "Python client for Sentry (https://sentry.io)"
 optional = false
 python-versions = ">=3.7"
 groups = ["bot"]
 files = [
-    {file = "sentry_sdk-3.0.1-py3-none-any.whl", hash = "sha256:feb0c131d2e497842e968f13363ef5f065f61d2517be005328766bc00e28e4b8"},
-    {file = "sentry_sdk-3.0.1.tar.gz", hash = "sha256:f70e3b7e789e2bfbb8d5614615037ab73303647aa7f782cc442452c6289696d7"},
+    {file = "sentry_sdk-3.1.0-py3-none-any.whl", hash = "sha256:9fb72ef170a4f59c82e7f4ff01232beefc0160c1cd0eca713c4dac4e0d2a0687"},
+    {file = "sentry_sdk-3.1.0.tar.gz", hash = "sha256:f1c58b825e0399a75b79b624011ad68df74569c4da6b7095d938d5b04639668b"},
 ]
 
 [package.dependencies]
